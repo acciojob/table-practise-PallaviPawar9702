@@ -1,18 +1,17 @@
-
-.caption{
-	text-align: center;
-	font-weight: normal;
-	margin-bottom: 5px;
-}
 .content{
 	margin: auto;
 	background-color: yellow;
 	border: 1px solid black;
 }
+.caption caption{
+	text-align: center;
+	font-weight: normal;
+	margin-bottom: 5px;
+}
 
 .content th,
-.content td,
-.content tr{
+.content tr,
+.content td{
 	border: 1px solid black;
 	padding: 5px
 	
