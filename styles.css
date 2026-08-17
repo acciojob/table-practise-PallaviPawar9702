@@ -1,1 +1,18 @@
-/*  your css code here. If applicable */
+
+.heading{
+	text-align: center;
+	font-weight: normal;
+	margin-bottom: 5px;
+}
+.content{
+	margin: auto;
+	background-color: yellow;
+	border: 1px solid black;
+}
+
+.content th,
+.content td{
+	border: 1px solid black;
+	padding: 5px
+	
+}
