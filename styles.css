@@ -1,17 +1,17 @@
-.content{
+table{
 	margin: auto;
 	background-color: yellow;
 	border: 1px solid black;
 }
-.caption caption{
+table caption{
 	text-align: center;
 	font-weight: normal;
 	margin-bottom: 5px;
 }
 
-.content th,
-.content tr,
-.content td{
+table th,
+table tr,
+table td{
 	border: 1px solid black;
 	padding: 5px
 	
